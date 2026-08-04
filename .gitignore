@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+
+# Builds
+/.next/
+/out/
+/dist/
+/.vinext/
+/.wrangler/
+
+# Local files
+.DS_Store
+.env*
+next-env.d.ts
