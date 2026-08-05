@@ -125,7 +125,11 @@ export default function Home() {
 
       <footer id="contact">
         <div><p className="eyebrow"><span /> NEXT STEP</p><h2>Let&apos;s build what&apos;s next.</h2></div>
-        <a className="button primary" href="mailto:hello@example.com">SAY HELLO <span>↗</span></a>
+        <div className="footer-links" aria-label="Contact links">
+          <a className="button primary" href="mailto:lachicabrentmatthew@gmail.com">EMAIL ME <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/brent-matthew-lachica-5a68b6417/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+          <a href="https://github.com/br1ntcode" target="_blank" rel="noreferrer">GITHUB ↗</a>
+        </div>
         <div className="footer-bottom"><span>© 2026 CLOUDPATH</span><span>LEARNING IN PUBLIC · PHILIPPINES</span></div>
       </footer>
     </main>
